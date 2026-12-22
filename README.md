@@ -35,4 +35,4 @@ A single `index.html` file using plain HTML, CSS and JavaScript. There is nothin
  
 ## Let's talk
  
-Curious what your own numbers would show? **[Get in touch](https://www.bitusainc.com/contact)**.
+Curious what your own numbers would show? **[Get in touch](https://preview-1795125357272910423.vibepreview.app/#contact)**.
