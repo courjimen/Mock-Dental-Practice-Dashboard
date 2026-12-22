@@ -2,7 +2,7 @@
  
 Your practice software holds a lot of answers. This demo shows how we can turn them into one clear, clickable view.
  
-**[▶ Try the live dashboard](https://YOUR-USERNAME.github.io/dental-dashboard/)**
+**[▶ Try the live dashboard](https://courjimen.github.io/Mock-Dental-Practice-Dashboard/)**
  
 ## Questions you can explore
  
